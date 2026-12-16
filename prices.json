@@ -1,4 +1,5 @@
 {
+ "last_slot": "2026-12-16 evening",
  "currency": "USD",
  "adults": 1,
  "searches": [
@@ -9,34 +10,7 @@
    "to": "MYR",
    "date": "2027-04-01",
    "return_date": "2027-04-04",
-   "price": 661,
-   "flight": {
-    "airline": "Southwest",
-    "depart": "2027-04-01 10:35",
-    "arrive": "2027-04-01 19:35",
-    "stops": 1,
-    "via": [
-     "BNA"
-    ]
-   },
-   "level": null,
-   "typical": null,
-   "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhooEgoyMDI3LTA0LTAxKAFAB0gXUABYFGoHCAESA01DSXIHCAESA01ZUhooEgoyMDI3LTA0LTA0KAFAB0gXUABYFGoHCAESA01ZUnIHCAESA01DSUABSAFwAZgBAQ&tfu=EgIIAg",
-   "checked": "2026-12-16T03:01:59Z",
-   "history": [
-    [
-     "2026-12-16T03:01:59Z",
-     661
-    ]
-   ]
-  },
-  {
-   "id": "outbound",
-   "label": "MCI to MYR",
-   "from": "MCI",
-   "to": "MYR",
-   "date": "2027-04-01",
-   "price": 235,
+   "price": 613,
    "flight": {
     "airline": "Delta",
     "depart": "2027-04-01 08:00",
@@ -48,8 +22,31 @@
    },
    "level": null,
    "typical": null,
+   "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhooEgoyMDI3LTA0LTAxKAFAB0gXUABYFGoHCAESA01DSXIHCAESA01ZUhooEgoyMDI3LTA0LTA0KAFAB0gXUABYFGoHCAESA01ZUnIHCAESA01DSUABSAFwAZgBAQ&tfu=EgIIAg",
+   "checked": "2026-12-16T21:25:46Z",
+   "history": [
+    [
+     "2026-12-16T03:01:59Z",
+     661
+    ],
+    [
+     "2026-12-16T21:25:46Z",
+     613
+    ]
+   ]
+  },
+  {
+   "id": "outbound",
+   "label": "MCI to MYR",
+   "from": "MCI",
+   "to": "MYR",
+   "date": "2027-04-01",
+   "price": null,
+   "flight": null,
+   "level": null,
+   "typical": null,
    "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhooEgoyMDI3LTA0LTAxKAFAB0gXUABYFGoHCAESA01DSXIHCAESA01ZUkABSAFwAZgBAg&tfu=EgIIAg",
-   "checked": "2026-12-16T03:01:59Z",
+   "checked": "2026-12-16T21:25:46Z",
    "history": [
     [
      "2026-12-16T03:01:59Z",
@@ -63,7 +60,7 @@
    "from": "MYR",
    "to": "MCI",
    "date": "2027-04-04",
-   "price": 427,
+   "price": 465,
    "flight": {
     "airline": "Southwest",
     "depart": "2027-04-04 10:45",
@@ -76,11 +73,15 @@
    "level": null,
    "typical": null,
    "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhooEgoyMDI3LTA0LTA0KAFAB0gXUABYFGoHCAESA01ZUnIHCAESA01DSUABSAFwAZgBAg&tfu=EgIIAg",
-   "checked": "2026-12-16T03:01:59Z",
+   "checked": "2026-12-16T21:25:46Z",
    "history": [
     [
      "2026-12-16T03:01:59Z",
      427
+    ],
+    [
+     "2026-12-16T21:25:46Z",
+     465
     ]
    ]
   }
