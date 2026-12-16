@@ -1,2 +1,19 @@
-# flight-tracker
-Track Google Flights
+# Flight tracker
+
+Checks flight prices twice a day and writes them to `prices.json`.
+
+## Setup
+
+1. Create a **public** GitHub repo and push these files, including the hidden `.github` folder.
+2. Sign up at serpapi.com on the free plan and copy your API key.
+3. In the repo, go to Settings > Secrets and variables > Actions and add a secret named `SERPAPI_KEY`.
+4. Go to Actions > Track flight prices > Run workflow.
+5. Check that `prices.json` appears in the repo.
+
+Never put the API key in a file. The repo is public, so your routes and dates are too.
+
+## Usage
+
+Each run uses 3 searches: the round trip plus each one-way. Twice a day is about 186 a month, against 250 on the free plan. The script skips a run when searches are nearly used up, and stops after the trip date.
+
+Change routes, dates and limits in `config.json`. Change the schedule in `.github/workflows/track.yml`.

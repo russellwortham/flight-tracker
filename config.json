@@ -1,0 +1,13 @@
+{
+  "adults": 1,
+  "currency": "USD",
+  "max_stops": 1,
+  "depart_no_earlier_than": "07:00",
+  "arrive_no_later_than": "21:00",
+  "min_searches_left": 10,
+  "searches": [
+    { "id": "roundtrip", "label": "Round trip", "from": "MCI", "to": "MYR", "date": "2027-04-01", "return_date": "2027-04-04" },
+    { "id": "outbound", "label": "MCI to MYR", "from": "MCI", "to": "MYR", "date": "2027-04-01" },
+    { "id": "return", "label": "MYR to MCI", "from": "MYR", "to": "MCI", "date": "2027-04-04" }
+  ]
+}
