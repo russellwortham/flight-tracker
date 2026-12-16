@@ -7,12 +7,14 @@ import urllib.parse
 import urllib.request
 from datetime import date, datetime, timezone
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 HERE = Path(__file__).parent
 CONFIG = HERE / "config.json"
 OUTPUT = HERE / "prices.json"
 MAX_HISTORY = 240
 NO_RESULTS = "hasn't returned any results"
+CENTRAL = ZoneInfo("America/Chicago")
 
 
 def get(path, **params):
@@ -20,6 +22,12 @@ def get(path, **params):
     url = f"https://serpapi.com/{path}?{urllib.parse.urlencode(params)}"
     with urllib.request.urlopen(url, timeout=90) as response:
         return json.load(response)
+
+
+def current_slot(now=None):
+    """Two slots per Central day, one check in each: never more than two checks a day."""
+    now = (now or datetime.now(timezone.utc)).astimezone(CENTRAL)
+    return f"{now:%Y-%m-%d} {'morning' if now.hour < 12 else 'evening'}"
 
 
 def hour_window(cfg):
@@ -99,6 +107,11 @@ def main():
         print("All trips are in the past. Nothing to check.")
         return 0
 
+    slot = current_slot()
+    if old.get("last_slot") == slot:
+        print(f"Already checked this {slot.split()[1]}. No searches used.")
+        return 0
+
     left = get("account.json").get("total_searches_left", 0)
     print(f"Searches left this month: {left}")
     if left < cfg["min_searches_left"] + len(active):
@@ -129,7 +142,7 @@ def main():
         results.append(entry)
 
     OUTPUT.write_text(
-        json.dumps({"currency": cfg["currency"], "adults": cfg["adults"], "searches": results}, indent=1) + "\n"
+        json.dumps({"last_slot": slot, "currency": cfg["currency"], "adults": cfg["adults"], "searches": results}, indent=1) + "\n"
     )
     return 1 if failures else 0  # a failed run makes GitHub notify you
 
