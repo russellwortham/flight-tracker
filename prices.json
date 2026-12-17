@@ -1,5 +1,5 @@
 {
- "last_slot": "2026-12-17 morning",
+ "last_slot": "2026-12-17 evening",
  "currency": "USD",
  "adults": 1,
  "searches": [
@@ -23,7 +23,7 @@
    "level": null,
    "typical": null,
    "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhooEgoyMDI3LTA0LTAxKAFAB0gXUABYFGoHCAESA01DSXIHCAESA01ZUhooEgoyMDI3LTA0LTA0KAFAB0gXUABYFGoHCAESA01ZUnIHCAESA01DSUABSAFwAZgBAQ&tfu=EgIIAg",
-   "checked": "2026-12-17T06:41:28Z",
+   "checked": "2026-12-17T18:28:21Z",
    "history": [
     [
      "2026-12-16T03:01:59Z",
@@ -32,10 +32,14 @@
     [
      "2026-12-16T21:25:46Z",
      613
+    ],
+    [
+     "2026-12-17T18:28:21Z",
+     613
     ]
    ],
-   "price_at": "2026-12-16T21:25:46Z",
-   "misses": 1
+   "price_at": "2026-12-17T18:28:21Z",
+   "misses": 0
   },
   {
    "id": "outbound",
@@ -56,7 +60,7 @@
    "level": null,
    "typical": null,
    "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhooEgoyMDI3LTA0LTAxKAFAB0gXUABYFGoHCAESA01DSXIHCAESA01ZUkABSAFwAZgBAg&tfu=EgIIAg",
-   "checked": "2026-12-17T06:41:28Z",
+   "checked": "2026-12-17T18:28:21Z",
    "history": [
     [
      "2026-12-16T03:01:59Z",
@@ -65,9 +69,13 @@
     [
      "2026-12-17T06:41:28Z",
      254
+    ],
+    [
+     "2026-12-17T18:28:21Z",
+     254
     ]
    ],
-   "price_at": "2026-12-17T06:41:28Z",
+   "price_at": "2026-12-17T18:28:21Z",
    "misses": 0
   },
   {
@@ -76,20 +84,20 @@
    "from": "MYR",
    "to": "MCI",
    "date": "2027-04-04",
-   "price": 465,
+   "price": 340,
    "flight": {
-    "airline": "Southwest",
-    "depart": "2027-04-04 10:45",
-    "arrive": "2027-04-04 15:50",
+    "airline": "Delta",
+    "depart": "2027-04-04 14:05",
+    "arrive": "2027-04-04 20:10",
     "stops": 1,
     "via": [
-     "BNA"
+     "ATL"
     ]
    },
    "level": null,
    "typical": null,
    "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhooEgoyMDI3LTA0LTA0KAFAB0gXUABYFGoHCAESA01ZUnIHCAESA01DSUABSAFwAZgBAg&tfu=EgIIAg",
-   "checked": "2026-12-17T06:41:28Z",
+   "checked": "2026-12-17T18:28:21Z",
    "history": [
     [
      "2026-12-16T03:01:59Z",
@@ -98,10 +106,14 @@
     [
      "2026-12-16T21:25:46Z",
      465
+    ],
+    [
+     "2026-12-17T18:28:21Z",
+     340
     ]
    ],
-   "price_at": "2026-12-16T21:25:46Z",
-   "misses": 1
+   "price_at": "2026-12-17T18:28:21Z",
+   "misses": 0
   }
  ]
 }
