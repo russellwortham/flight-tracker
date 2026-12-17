@@ -20,4 +20,6 @@ The workflow starts up to 6 times a day, because GitHub sometimes drops schedule
 
 The script skips a check when searches are nearly used up, and stops after the trip date.
 
+If a search comes back empty, the last good price stays. `price_at` says when it was found, `misses` counts the empty checks since, and the run log gives the reason.
+
 Change routes, dates and limits in `config.json`. Change the schedule in `.github/workflows/track.yml`.

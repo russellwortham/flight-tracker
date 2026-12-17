@@ -73,6 +73,15 @@ def matches(option, search, cfg):
     )
 
 
+def explain_empty(data, search, cfg):
+    """Say why a search gave no price, for the run log."""
+    options = (data.get("best_flights") or []) + (data.get("other_flights") or [])
+    if not options:
+        return data.get("error") or "SerpApi returned no flights"
+    priced = [o for o in options if o.get("price")]
+    return f"{len(options)} flights returned, {len(priced)} with a price, 0 within the limits"
+
+
 def summarize(data, search, cfg):
     options = (data.get("best_flights") or []) + (data.get("other_flights") or [])
     options = [o for o in options if matches(o, search, cfg)]
@@ -131,12 +140,19 @@ def main():
             data = get("search.json", **build_params(search, cfg))
             if data.get("error") and NO_RESULTS not in data["error"]:
                 raise RuntimeError(data["error"])
-            entry.update(summarize(data, search, cfg), checked=now)
-            if entry["price"] is not None:
+            found = summarize(data, search, cfg)
+            entry["checked"] = now
+            if found["price"] is None:
+                # An empty search does not prove that there is no flight: keep the last good price.
+                entry["misses"] = entry.get("misses", 0) + 1
+                print(f"{search['label']}: no result ({explain_empty(data, search, cfg)}). Keeping {entry.get('price')}")
+            else:
+                entry.update(found, price_at=now, misses=0)
                 history = (history + [[now, entry["price"]]])[-MAX_HISTORY:]
-            print(f"{search['label']}: {entry['price']}")
+                print(f"{search['label']}: {entry['price']}")
         except (urllib.error.URLError, TimeoutError, RuntimeError, ValueError, KeyError) as error:
             failures += 1
+            entry["misses"] = entry.get("misses", 0) + 1
             print(f"{search['label']}: failed ({type(error).__name__}: {error})")
         entry["history"] = history
         results.append(entry)
