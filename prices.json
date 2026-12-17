@@ -1,5 +1,5 @@
 {
- "last_slot": "2026-12-16 evening",
+ "last_slot": "2026-12-17 morning",
  "currency": "USD",
  "adults": 1,
  "searches": [
@@ -10,20 +10,12 @@
    "to": "MYR",
    "date": "2027-04-01",
    "return_date": "2027-04-04",
-   "price": 613,
-   "flight": {
-    "airline": "Delta",
-    "depart": "2027-04-01 08:00",
-    "arrive": "2027-04-01 13:10",
-    "stops": 1,
-    "via": [
-     "ATL"
-    ]
-   },
+   "price": null,
+   "flight": null,
    "level": null,
    "typical": null,
    "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhooEgoyMDI3LTA0LTAxKAFAB0gXUABYFGoHCAESA01DSXIHCAESA01ZUhooEgoyMDI3LTA0LTA0KAFAB0gXUABYFGoHCAESA01ZUnIHCAESA01DSUABSAFwAZgBAQ&tfu=EgIIAg",
-   "checked": "2026-12-16T21:25:46Z",
+   "checked": "2026-12-17T06:41:28Z",
    "history": [
     [
      "2026-12-16T03:01:59Z",
@@ -41,16 +33,28 @@
    "from": "MCI",
    "to": "MYR",
    "date": "2027-04-01",
-   "price": null,
-   "flight": null,
+   "price": 254,
+   "flight": {
+    "airline": "Delta",
+    "depart": "2027-04-01 08:00",
+    "arrive": "2027-04-01 13:10",
+    "stops": 1,
+    "via": [
+     "ATL"
+    ]
+   },
    "level": null,
    "typical": null,
    "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhooEgoyMDI3LTA0LTAxKAFAB0gXUABYFGoHCAESA01DSXIHCAESA01ZUkABSAFwAZgBAg&tfu=EgIIAg",
-   "checked": "2026-12-16T21:25:46Z",
+   "checked": "2026-12-17T06:41:28Z",
    "history": [
     [
      "2026-12-16T03:01:59Z",
      235
+    ],
+    [
+     "2026-12-17T06:41:28Z",
+     254
     ]
    ]
   },
@@ -60,20 +64,12 @@
    "from": "MYR",
    "to": "MCI",
    "date": "2027-04-04",
-   "price": 465,
-   "flight": {
-    "airline": "Southwest",
-    "depart": "2027-04-04 10:45",
-    "arrive": "2027-04-04 15:50",
-    "stops": 1,
-    "via": [
-     "BNA"
-    ]
-   },
+   "price": null,
+   "flight": null,
    "level": null,
    "typical": null,
    "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhooEgoyMDI3LTA0LTA0KAFAB0gXUABYFGoHCAESA01ZUnIHCAESA01DSUABSAFwAZgBAg&tfu=EgIIAg",
-   "checked": "2026-12-16T21:25:46Z",
+   "checked": "2026-12-17T06:41:28Z",
    "history": [
     [
      "2026-12-16T03:01:59Z",
