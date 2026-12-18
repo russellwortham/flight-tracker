@@ -1,5 +1,5 @@
 {
- "last_slot": "2026-12-17 evening",
+ "last_slot": "2026-12-18 morning",
  "currency": "USD",
  "adults": 1,
  "searches": [
@@ -23,7 +23,7 @@
    "level": null,
    "typical": null,
    "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhooEgoyMDI3LTA0LTAxKAFAB0gXUABYFGoHCAESA01DSXIHCAESA01ZUhooEgoyMDI3LTA0LTA0KAFAB0gXUABYFGoHCAESA01ZUnIHCAESA01DSUABSAFwAZgBAQ&tfu=EgIIAg",
-   "checked": "2026-12-17T18:28:21Z",
+   "checked": "2026-12-18T08:24:36Z",
    "history": [
     [
      "2026-12-16T03:01:59Z",
@@ -36,9 +36,13 @@
     [
      "2026-12-17T18:28:21Z",
      613
+    ],
+    [
+     "2026-12-18T08:24:36Z",
+     613
     ]
    ],
-   "price_at": "2026-12-17T18:28:21Z",
+   "price_at": "2026-12-18T08:24:36Z",
    "misses": 0
   },
   {
@@ -60,7 +64,7 @@
    "level": null,
    "typical": null,
    "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhooEgoyMDI3LTA0LTAxKAFAB0gXUABYFGoHCAESA01DSXIHCAESA01ZUkABSAFwAZgBAg&tfu=EgIIAg",
-   "checked": "2026-12-17T18:28:21Z",
+   "checked": "2026-12-18T08:24:36Z",
    "history": [
     [
      "2026-12-16T03:01:59Z",
@@ -73,9 +77,13 @@
     [
      "2026-12-17T18:28:21Z",
      254
+    ],
+    [
+     "2026-12-18T08:24:36Z",
+     254
     ]
    ],
-   "price_at": "2026-12-17T18:28:21Z",
+   "price_at": "2026-12-18T08:24:36Z",
    "misses": 0
   },
   {
@@ -84,11 +92,11 @@
    "from": "MYR",
    "to": "MCI",
    "date": "2027-04-04",
-   "price": 340,
+   "price": 360,
    "flight": {
     "airline": "Delta",
-    "depart": "2027-04-04 14:05",
-    "arrive": "2027-04-04 20:10",
+    "depart": "2027-04-04 10:52",
+    "arrive": "2027-04-04 16:04",
     "stops": 1,
     "via": [
      "ATL"
@@ -97,7 +105,7 @@
    "level": null,
    "typical": null,
    "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhooEgoyMDI3LTA0LTA0KAFAB0gXUABYFGoHCAESA01ZUnIHCAESA01DSUABSAFwAZgBAg&tfu=EgIIAg",
-   "checked": "2026-12-17T18:28:21Z",
+   "checked": "2026-12-18T08:24:36Z",
    "history": [
     [
      "2026-12-16T03:01:59Z",
@@ -110,9 +118,13 @@
     [
      "2026-12-17T18:28:21Z",
      340
+    ],
+    [
+     "2026-12-18T08:24:36Z",
+     360
     ]
    ],
-   "price_at": "2026-12-17T18:28:21Z",
+   "price_at": "2026-12-18T08:24:36Z",
    "misses": 0
   }
  ]
