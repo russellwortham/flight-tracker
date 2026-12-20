@@ -1,5 +1,5 @@
 {
- "last_slot": "2026-12-20 morning",
+ "last_slot": "2026-12-20 evening",
  "currency": "USD",
  "adults": 1,
  "searches": [
@@ -23,7 +23,7 @@
    "level": null,
    "typical": null,
    "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhooEgoyMDI3LTA0LTAxKAFAB0gXUABYFGoHCAESA01DSXIHCAESA01ZUhooEgoyMDI3LTA0LTA0KAFAB0gXUABYFGoHCAESA01ZUnIHCAESA01DSUABSAFwAZgBAQ&tfu=EgIIAg",
-   "checked": "2026-12-20T08:18:08Z",
+   "checked": "2026-12-20T18:54:04Z",
    "history": [
     [
      "2026-12-16T03:01:59Z",
@@ -56,9 +56,13 @@
     [
      "2026-12-20T08:18:08Z",
      613
+    ],
+    [
+     "2026-12-20T18:54:04Z",
+     613
     ]
    ],
-   "price_at": "2026-12-20T08:18:08Z",
+   "price_at": "2026-12-20T18:54:04Z",
    "misses": 0
   },
   {
@@ -80,7 +84,7 @@
    "level": null,
    "typical": null,
    "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhooEgoyMDI3LTA0LTAxKAFAB0gXUABYFGoHCAESA01DSXIHCAESA01ZUkABSAFwAZgBAg&tfu=EgIIAg",
-   "checked": "2026-12-20T08:18:08Z",
+   "checked": "2026-12-20T18:54:04Z",
    "history": [
     [
      "2026-12-16T03:01:59Z",
@@ -113,9 +117,13 @@
     [
      "2026-12-20T08:18:08Z",
      254
+    ],
+    [
+     "2026-12-20T18:54:04Z",
+     254
     ]
    ],
-   "price_at": "2026-12-20T08:18:08Z",
+   "price_at": "2026-12-20T18:54:04Z",
    "misses": 0
   },
   {
@@ -137,7 +145,7 @@
    "level": null,
    "typical": null,
    "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhooEgoyMDI3LTA0LTA0KAFAB0gXUABYFGoHCAESA01ZUnIHCAESA01DSUABSAFwAZgBAg&tfu=EgIIAg",
-   "checked": "2026-12-20T08:18:08Z",
+   "checked": "2026-12-20T18:54:04Z",
    "history": [
     [
      "2026-12-16T03:01:59Z",
@@ -170,9 +178,13 @@
     [
      "2026-12-20T08:18:08Z",
      360
+    ],
+    [
+     "2026-12-20T18:54:04Z",
+     360
     ]
    ],
-   "price_at": "2026-12-20T08:18:08Z",
+   "price_at": "2026-12-20T18:54:04Z",
    "misses": 0
   }
  ]
