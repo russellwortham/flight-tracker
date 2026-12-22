@@ -1,5 +1,5 @@
 {
- "last_slot": "2026-12-22 morning",
+ "last_slot": "2026-12-22 evening",
  "currency": "USD",
  "adults": 1,
  "searches": [
@@ -10,20 +10,20 @@
    "to": "MYR",
    "date": "2027-04-01",
    "return_date": "2027-04-04",
-   "price": 614,
+   "price": 645,
    "flight": {
-    "airline": "Delta",
-    "depart": "2027-04-01 08:00",
-    "arrive": "2027-04-01 13:10",
+    "airline": "Southwest",
+    "depart": "2027-04-01 10:35",
+    "arrive": "2027-04-01 19:35",
     "stops": 1,
     "via": [
-     "ATL"
+     "BNA"
     ]
    },
    "level": null,
    "typical": null,
    "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhooEgoyMDI3LTA0LTAxKAFAB0gXUABYFGoHCAESA01DSXIHCAESA01ZUhooEgoyMDI3LTA0LTA0KAFAB0gXUABYFGoHCAESA01ZUnIHCAESA01DSUABSAFwAZgBAQ&tfu=EgIIAg",
-   "checked": "2026-12-22T07:05:54Z",
+   "checked": "2026-12-22T19:55:56Z",
    "history": [
     [
      "2026-12-16T03:01:59Z",
@@ -72,9 +72,13 @@
     [
      "2026-12-22T07:05:54Z",
      614
+    ],
+    [
+     "2026-12-22T19:55:56Z",
+     645
     ]
    ],
-   "price_at": "2026-12-22T07:05:54Z",
+   "price_at": "2026-12-22T19:55:56Z",
    "misses": 0
   },
   {
@@ -83,20 +87,20 @@
    "from": "MCI",
    "to": "MYR",
    "date": "2027-04-01",
-   "price": 254,
+   "price": 295,
    "flight": {
-    "airline": "Delta",
-    "depart": "2027-04-01 08:00",
-    "arrive": "2027-04-01 13:10",
+    "airline": "Southwest",
+    "depart": "2027-04-01 10:35",
+    "arrive": "2027-04-01 19:35",
     "stops": 1,
     "via": [
-     "ATL"
+     "BNA"
     ]
    },
    "level": null,
    "typical": null,
    "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhooEgoyMDI3LTA0LTAxKAFAB0gXUABYFGoHCAESA01DSXIHCAESA01ZUkABSAFwAZgBAg&tfu=EgIIAg",
-   "checked": "2026-12-22T07:05:54Z",
+   "checked": "2026-12-22T19:55:56Z",
    "history": [
     [
      "2026-12-16T03:01:59Z",
@@ -145,9 +149,13 @@
     [
      "2026-12-22T07:05:54Z",
      254
+    ],
+    [
+     "2026-12-22T19:55:56Z",
+     295
     ]
    ],
-   "price_at": "2026-12-22T07:05:54Z",
+   "price_at": "2026-12-22T19:55:56Z",
    "misses": 0
   },
   {
@@ -156,20 +164,20 @@
    "from": "MYR",
    "to": "MCI",
    "date": "2027-04-04",
-   "price": 360,
+   "price": 519,
    "flight": {
-    "airline": "Delta",
-    "depart": "2027-04-04 14:05",
-    "arrive": "2027-04-04 20:13",
+    "airline": "Southwest",
+    "depart": "2027-04-04 10:45",
+    "arrive": "2027-04-04 15:50",
     "stops": 1,
     "via": [
-     "ATL"
+     "BNA"
     ]
    },
    "level": null,
    "typical": null,
    "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhooEgoyMDI3LTA0LTA0KAFAB0gXUABYFGoHCAESA01ZUnIHCAESA01DSUABSAFwAZgBAg&tfu=EgIIAg",
-   "checked": "2026-12-22T07:05:54Z",
+   "checked": "2026-12-22T19:55:56Z",
    "history": [
     [
      "2026-12-16T03:01:59Z",
@@ -218,9 +226,13 @@
     [
      "2026-12-22T07:05:54Z",
      360
+    ],
+    [
+     "2026-12-22T19:55:56Z",
+     519
     ]
    ],
-   "price_at": "2026-12-22T07:05:54Z",
+   "price_at": "2026-12-22T19:55:56Z",
    "misses": 0
   }
  ]
