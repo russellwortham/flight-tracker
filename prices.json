@@ -1,5 +1,5 @@
 {
- "last_slot": "2026-12-25 morning",
+ "last_slot": "2026-12-25 evening",
  "currency": "USD",
  "adults": 1,
  "searches": [
@@ -10,20 +10,20 @@
    "to": "MYR",
    "date": "2027-04-01",
    "return_date": "2027-04-04",
-   "price": 645,
+   "price": 560,
    "flight": {
-    "airline": "Southwest",
-    "depart": "2027-04-01 10:35",
-    "arrive": "2027-04-01 19:35",
+    "airline": "Delta",
+    "depart": "2027-04-01 08:00",
+    "arrive": "2027-04-01 13:10",
     "stops": 1,
     "via": [
-     "BNA"
+     "ATL"
     ]
    },
    "level": null,
    "typical": null,
    "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhooEgoyMDI3LTA0LTAxKAFAB0gXUABYFGoHCAESA01DSXIHCAESA01ZUhooEgoyMDI3LTA0LTA0KAFAB0gXUABYFGoHCAESA01ZUnIHCAESA01DSUABSAFwAZgBAQ&tfu=EgIIAg",
-   "checked": "2026-12-25T07:03:14Z",
+   "checked": "2026-12-25T19:20:29Z",
    "history": [
     [
      "2026-12-16T03:01:59Z",
@@ -96,9 +96,13 @@
     [
      "2026-12-25T07:03:14Z",
      645
+    ],
+    [
+     "2026-12-25T19:20:29Z",
+     560
     ]
    ],
-   "price_at": "2026-12-25T07:03:14Z",
+   "price_at": "2026-12-25T19:20:29Z",
    "misses": 0
   },
   {
@@ -120,7 +124,7 @@
    "level": null,
    "typical": null,
    "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhooEgoyMDI3LTA0LTAxKAFAB0gXUABYFGoHCAESA01DSXIHCAESA01ZUkABSAFwAZgBAg&tfu=EgIIAg",
-   "checked": "2026-12-25T07:03:14Z",
+   "checked": "2026-12-25T19:20:29Z",
    "history": [
     [
      "2026-12-16T03:01:59Z",
@@ -193,9 +197,13 @@
     [
      "2026-12-25T07:03:14Z",
      280
+    ],
+    [
+     "2026-12-25T19:20:29Z",
+     280
     ]
    ],
-   "price_at": "2026-12-25T07:03:14Z",
+   "price_at": "2026-12-25T19:20:29Z",
    "misses": 0
   },
   {
@@ -204,11 +212,11 @@
    "from": "MYR",
    "to": "MCI",
    "date": "2027-04-04",
-   "price": 479,
+   "price": 280,
    "flight": {
     "airline": "Delta",
-    "depart": "2027-04-04 10:52",
-    "arrive": "2027-04-04 16:00",
+    "depart": "2027-04-04 14:05",
+    "arrive": "2027-04-04 20:13",
     "stops": 1,
     "via": [
      "ATL"
@@ -217,7 +225,7 @@
    "level": null,
    "typical": null,
    "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhooEgoyMDI3LTA0LTA0KAFAB0gXUABYFGoHCAESA01ZUnIHCAESA01DSUABSAFwAZgBAg&tfu=EgIIAg",
-   "checked": "2026-12-25T07:03:14Z",
+   "checked": "2026-12-25T19:20:29Z",
    "history": [
     [
      "2026-12-16T03:01:59Z",
@@ -290,9 +298,13 @@
     [
      "2026-12-25T07:03:14Z",
      479
+    ],
+    [
+     "2026-12-25T19:20:29Z",
+     280
     ]
    ],
-   "price_at": "2026-12-25T07:03:14Z",
+   "price_at": "2026-12-25T19:20:29Z",
    "misses": 0
   }
  ]
